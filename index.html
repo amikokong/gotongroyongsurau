@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gotong-Royong Santai Surau Taman Kota Damansara — 2 Januari 2027</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Anton (Tajuk Poster) & Plus Jakarta Sans (Teks Mudah Dibaca) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* Gaya Tipografi & Tema Reka Bentuk A (Poster Komuniti Bertenaga) */
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FCD34D;
+      color: #111827;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .font-poster {
+      font-family: 'Anton', sans-serif;
+      letter-spacing: 0.02em;
+    }
+
+    /* Bayang gaya neo-brutalist yang tajam & konsisten */
+    .brutal-shadow {
+      box-shadow: 4px 4px 0px #111827;
+    }
+
+    .brutal-shadow-sm {
+      box-shadow: 3px 3px 0px #111827;
+    }
+
+    /* Kesan tekan butang yang responsif untuk sentuhan & tetikus */
+    .brutal-btn {
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+    }
+
+    .brutal-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #111827;
+    }
+
+    /* Animasi kemunculan modal & toast */
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: translateY(14px) scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .animate-pop-in {
+      animation: popIn 0.2s ease-out forwards;
+    }
+
+    /* Kotak semak tersuai */
+    .custom-check:checked + label {
+      background-color: #0D6E6E;
+      color: #FFFFFF;
+      border-color: #111827;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#FCD34D] text-slate-900 antialiased selection:bg-[#0D6E6E] selection:text-white">
+
+  <!-- Kontena Utama (Mesra Telefon & Kemas di Skrin Besar) -->
+  <div class="min-h-screen max-w-lg mx-auto bg-[#FCD34D] md:my-6 md:rounded-[32px] md:border-[3px] md:border-slate-900 md:overflow-hidden md:shadow-2xl flex flex-col">
+
+    <!-- ========================================================= -->
+    <!-- BAHAGIAN HERO (Hijau Teal Pekat)                          -->
+    <!-- ========================================================= -->
+    <header class="bg-[#0D6E6E] px-5 pt-5 pb-0 relative overflow-hidden">
+      <!-- Bar Atas: Logo Program & Bilangan Peserta -->
+      <div class="flex items-center justify-between gap-3 mb-4">
+        <!-- Logo Rasmi dalam Bingkai Putih Gaya Reka Bentuk A -->
+        <div class="bg-white border-2 border-slate-900 rounded-2xl px-2.5 py-1.5 brutal-shadow-sm inline-flex items-center max-w-[62%]">
+          <img
+            src="https://resizer-vortals.eco.astro.com.my/tr:w-auto,h-auto,q-80,f-webp/https://media.astroawani.com/awani/media/uploads/image/2026-04/TB_Logo%20UniMAIWP_Facebook%20MAIWP%20International%20University.jpg?VersionId=MVT9M5KlZX9ipC7u7U9ve3eYgSsNdRrS"
+            alt="Logo Rakan Program Gotong-Royong"
+            class="h-10 sm:h-11 w-auto max-w-full object-contain rounded-lg"
+            onerror="this.onerror=null;this.src='https://placehold.co/180x48/ffffff/0D6E6E?text=Logo+Program';"
+          />
+        </div>
+
+        <button
+          id="openParticipantsBtn"
+          type="button"
+          class="brutal-btn inline-flex items-center gap-1.5 bg-[#FFFBEB] text-slate-950 border-2 border-slate-900 text-xs font-extrabold px-3 py-2 rounded-full brutal-shadow-sm hover:bg-amber-100 shrink-0"
+          aria-label="Lihat senarai peserta yang telah mendaftar"
+        >
+          <svg class="w-3.5 h-3.5 text-[#0D6E6E]" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
+          </svg>
+          <span id="headerParticipantCount">21</span> Sertai
+        </button>
+      </div>
+
+      <!-- Lencana Komuniti -->
+      <div class="mb-3">
+        <div class="inline-flex items-center gap-2 bg-slate-950 text-[#FCD34D] text-xs font-bold px-3.5 py-1.5 rounded-full">
+          <span class="w-2 h-2 rounded-full bg-[#FCD34D] animate-pulse"></span>
+          Penduduk Taman Kota Damansara
+        </div>
+      </div>
+
+      <!-- Tajuk Utama Poster -->
+      <h1 class="font-poster text-white text-[46px] sm:text-[52px] leading-[0.96] uppercase tracking-wide">
+        Gotong-Royong<br />Surau Kita
+      </h1>
+      <p class="mt-3 text-teal-50 text-sm sm:text-[15px] font-medium leading-relaxed max-w-md">
+        Jom bersama-sama mengimarahkan &amp; membersihkan Surau Taman Kota Damansara demi keselesaan semua jemaah.
+      </p>
+
+      <!-- Kiraan Detik Menuju 2 Januari 2027, 7:00 Pagi -->
+      <div
+        id="countdownContainer"
+        class="mt-4 inline-flex items-center gap-2 bg-[#094D4D] border border-teal-400/30 rounded-xl px-3.5 py-2 text-xs text-teal-50"
+      >
+        <svg class="w-4 h-4 text-[#FCD34D] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <span id="countdownText" class="font-semibold">Mengira masa...</span>
+      </div>
+
+      <!-- Ilustrasi SVG Asli: Siluet Surau, Kubah & Matahari Pagi -->
+      <div class="mt-5 -mx-5">
+        <svg viewBox="0 0 380 96" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto block" role="img" aria-label="Ilustrasi Surau Taman Kota Damansara pada waktu pagi">
+          <!-- Matahari Pagi -->
+          <circle cx="316" cy="30" r="20" fill="#FCD34D" />
+          <circle cx="316" cy="30" r="27" stroke="#FCD34D" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 4" />
+          <!-- Pokok Kiri -->
+          <circle cx="48" cy="68" r="20" fill="#10B981" />
+          <rect x="46" y="76" width="5" height="15" fill="#78350F" />
+          <!-- Pokok Kecil Kanan -->
+          <circle cx="342" cy="76" r="13" fill="#34D399" />
+          <rect x="340" y="81" width="4" height="10" fill="#78350F" />
+          <!-- Kubah Surau -->
+          <path d="M140 56C140 27 162 14 190 14C218 14 240 27 240 56H140Z" fill="#094D4D" stroke="#FFFFFF" stroke-width="2.5" />
+          <!-- Puncak Kubah -->
+          <path d="M190 4V14" stroke="#FCD34D" stroke-width="2.5" stroke-linecap="round" />
+          <circle cx="190" cy="6" r="3.5" fill="#FCD34D" />
+          <!-- Badan Surau -->
+          <rect x="120" y="56" width="140" height="35" fill="#094D4D" stroke="#FFFFFF" stroke-width="2.5" />
+          <!-- Pintu Gerbang Surau -->
+          <path d="M176 91V71C176 64 182 60 190 60C198 60 204 64 204 71V91H176Z" fill="#FCD34D" />
+          <!-- Tingkap -->
+          <rect x="138" y="68" width="18" height="13" rx="2" fill="#FCD34D" />
+          <rect x="224" y="68" width="18" height="13" rx="2" fill="#FCD34D" />
+          <!-- Menara Kecil -->
+          <rect x="260" y="40" width="24" height="51" fill="#0A5C5C" stroke="#FFFFFF" stroke-width="2" />
+          <path d="M260 40L272 25L284 40H260Z" fill="#FCD34D" />
+          <!-- Garis Tanah -->
+          <rect x="0" y="90" width="380" height="6" fill="#111827" />
+        </svg>
+      </div>
+    </header>
+
+    <!-- ========================================================= -->
+    <!-- BAHAGIAN KANDUNGAN UTAMA (Kuning Cerah)                   -->
+    <!-- ========================================================= -->
+    <main class="px-5 pt-5 pb-28 space-y-5 flex-1">
+
+      <!-- Banner Status Pendaftaran (Muncul selepas pengguna mendaftar) -->
+      <section
+        id="registeredBanner"
+        class="hidden bg-emerald-600 text-white border-2 border-slate-900 rounded-2xl p-4 brutal-shadow-sm animate-pop-in"
+      >
+        <div class="flex items-start justify-between gap-3">
+          <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-xl bg-white text-emerald-700 flex items-center justify-center shrink-0 border-2 border-slate-900">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-emerald-100">Penyertaan Disahkan</p>
+              <p id="registeredSummaryText" class="text-sm font-bold leading-snug mt-0.5"></p>
+            </div>
+          </div>
+          <button
+            id="viewTicketBtn"
+            type="button"
+            class="brutal-btn shrink-0 bg-[#FCD34D] text-slate-950 border-2 border-slate-900 text-xs font-extrabold px-3 py-1.5 rounded-xl brutal-shadow-sm"
+          >
+            Semak
+          </button>
+        </div>
+      </section>
+
+      <!-- Kad Tarikh & Masa (2 Blok Hitam Kontras Tinggi) -->
+      <section aria-label="Tarikh dan Masa Program" class="grid grid-cols-2 gap-3">
+        <div class="bg-slate-950 rounded-2xl p-4 text-center">
+          <div class="font-poster text-[#FCD34D] text-2xl sm:text-[26px] leading-tight">2 JAN 2027</div>
+          <div class="text-xs sm:text-sm text-slate-300 font-semibold mt-1">Hari Sabtu</div>
+        </div>
+        <div class="bg-slate-950 rounded-2xl p-4 text-center">
+          <div class="font-poster text-[#FCD34D] text-2xl sm:text-[26px] leading-tight">7:00 PAGI</div>
+          <div class="text-xs sm:text-sm text-slate-300 font-semibold mt-1">Berkumpul di Surau</div>
+        </div>
+      </section>
+
+      <!-- Bar Butang Pantas: Simpan Kalendar & Kongsi Hebahan -->
+      <section class="grid grid-cols-2 gap-3" aria-label="Tindakan Pantas">
+        <button
+          id="downloadIcsBtn"
+          type="button"
+          class="brutal-btn bg-white border-2 border-slate-900 rounded-xl px-3 py-3 brutal-shadow-sm flex items-center justify-center gap-2 text-xs sm:text-sm font-extrabold text-slate-900 hover:bg-amber-50"
+        >
+          <svg class="w-4 h-4 text-[#0D6E6E] shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+          </svg>
+          Simpan Kalendar
+        </button>
+
+        <button
+          id="shareEventBtn"
+          type="button"
+          class="brutal-btn bg-white border-2 border-slate-900 rounded-xl px-3 py-3 brutal-shadow-sm flex items-center justify-center gap-2 text-xs sm:text-sm font-extrabold text-slate-900 hover:bg-amber-50"
+        >
+          <svg class="w-4 h-4 text-[#E55B3C] shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
+          </svg>
+          Kongsi Hebahan
+        </button>
+      </section>
+
+      <!-- Peringatan Peralatan Interaktif: Penyapu & Kain Lap -->
+      <section class="bg-[#FFFBEB] border-2 border-slate-900 rounded-2xl p-4 brutal-shadow-sm">
+        <div class="flex items-start justify-between gap-2 mb-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-[#E55B3C] text-white flex items-center justify-center shrink-0 border-2 border-slate-900">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="text-sm font-extrabold uppercase tracking-tight text-slate-950">
+                Sila Bawa Sendiri
+              </h2>
+              <p class="text-xs text-slate-600 font-medium">
+                Tandakan barang yang sudah anda sediakan:
+              </p>
+            </div>
+          </div>
+          <span id="checklistStatusBadge" class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 shrink-0">
+            0/2 Wajib
+          </span>
+        </div>
+
+        <!-- Senarai Semak Boleh Ditanda -->
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <input type="checkbox" id="chk-penyapu" class="custom-check sr-only" data-gear="penyapu" />
+            <label
+              for="chk-penyapu"
+              class="brutal-btn flex items-center justify-between gap-2 w-full px-3 py-2.5 rounded-xl border-2 border-slate-900 bg-white text-xs sm:text-sm font-bold cursor-pointer select-none"
+            >
+              <span>Penyapu</span>
+              <span class="check-indicator text-[11px] font-extrabold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900">Wajib</span>
+            </label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="chk-kainlap" class="custom-check sr-only" data-gear="kainlap" />
+            <label
+              for="chk-kainlap"
+              class="brutal-btn flex items-center justify-between gap-2 w-full px-3 py-2.5 rounded-xl border-2 border-slate-900 bg-white text-xs sm:text-sm font-bold cursor-pointer select-none"
+            >
+              <span>Kain lap</span>
+              <span class="check-indicator text-[11px] font-extrabold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900">Wajib</span>
+            </label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="chk-sarung" class="custom-check sr-only" data-gear="sarung" />
+            <label
+              for="chk-sarung"
+              class="brutal-btn flex items-center justify-between gap-2 w-full px-3 py-2.5 rounded-xl border-2 border-slate-900 bg-white text-xs sm:text-sm font-semibold cursor-pointer select-none"
+            >
+              <span>Sarung tangan</span>
+              <span class="text-[10px] opacity-75">Pilihan</span>
+            </label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="chk-air" class="custom-check sr-only" data-gear="air" />
+            <label
+              for="chk-air"
+              class="brutal-btn flex items-center justify-between gap-2 w-full px-3 py-2.5 rounded-xl border-2 border-slate-900 bg-white text-xs sm:text-sm font-semibold cursor-pointer select-none"
+            >
+              <span>Botol air</span>
+              <span class="text-[10px] opacity-75">Pilihan</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Senarai Tugasan (Fokus Pembersihan) — Boleh Ditekan Untuk Pilih Zon -->
+      <section aria-labelledby="tajuk-fokus">
+        <div class="flex items-end justify-between mb-2.5 px-0.5">
+          <div>
+            <h2 id="tajuk-fokus" class="text-base font-extrabold text-slate-950 uppercase tracking-tight">
+              Fokus Pembersihan
+            </h2>
+            <p class="text-xs font-medium text-slate-800">
+              Ketik mana-mana zon untuk terus daftar di zon tersebut.
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <!-- Tugasan 1: Buang sampah -->
+          <button
+            type="button"
+            data-zone="Buang sampah"
+            class="zone-card brutal-btn w-full text-left bg-white border-2 border-slate-900 rounded-2xl p-3.5 brutal-shadow-sm flex items-center gap-3.5 hover:bg-teal-50"
+          >
+            <div class="w-11 h-11 rounded-full bg-[#0D6E6E] text-white flex items-center justify-center shrink-0 border-2 border-slate-900">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0" />
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-sm sm:text-[15px] font-extrabold text-slate-900 leading-tight">Buang sampah</p>
+                <span class="zone-count text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-teal-100 text-teal-900 shrink-0" data-zone-count="Buang sampah">6 peserta</span>
+              </div>
+              <p class="text-xs sm:text-[13px] text-slate-600 mt-1">Kutip &amp; asingkan sampah sekitar perkarangan surau.</p>
+            </div>
+          </button>
+
+          <!-- Tugasan 2: Bersihkan jalan kawasan surau -->
+          <button
+            type="button"
+            data-zone="Bersihkan jalan kawasan surau"
+            class="zone-card brutal-btn w-full text-left bg-white border-2 border-slate-900 rounded-2xl p-3.5 brutal-shadow-sm flex items-center gap-3.5 hover:bg-orange-50"
+          >
+            <div class="w-11 h-11 rounded-full bg-[#E55B3C] text-white flex items-center justify-center shrink-0 border-2 border-slate-900">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" />
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-sm sm:text-[15px] font-extrabold text-slate-900 leading-tight">Bersihkan jalan kawasan surau</p>
+                <span class="zone-count text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-orange-100 text-orange-900 shrink-0" data-zone-count="Bersihkan jalan kawasan surau">8 peserta</span>
+              </div>
+              <p class="text-xs sm:text-[13px] text-slate-600 mt-1">Sapu daun kering, laluan masuk &amp; kawasan parkir.</p>
+            </div>
+          </button>
+
+          <!-- Tugasan 3: Bersihkan kawasan solat -->
+          <button
+            type="button"
+            data-zone="Bersihkan kawasan solat"
+            class="zone-card brutal-btn w-full text-left bg-white border-2 border-slate-900 rounded-2xl p-3.5 brutal-shadow-sm flex items-center gap-3.5 hover:bg-emerald-50"
+          >
+            <div class="w-11 h-11 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0 border-2 border-slate-900">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-sm sm:text-[15px] font-extrabold text-slate-900 leading-tight">Bersihkan kawasan solat</p>
+                <span class="zone-count text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-900 shrink-0" data-zone-count="Bersihkan kawasan solat">7 peserta</span>
+              </div>
+              <p class="text-xs sm:text-[13px] text-slate-600 mt-1">Lap cermin, rak sejadah, kipas &amp; ruang dalam surau.</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Kad Atur Cara Ringkas & Lokasi (Boleh Buka/Tutup) -->
+      <section class="bg-white border-2 border-slate-900 rounded-2xl brutal-shadow-sm overflow-hidden">
+        <button
+          id="toggleInfoBtn"
+          type="button"
+          class="w-full px-4 py-3.5 flex items-center justify-between text-left font-extrabold text-sm text-slate-900 hover:bg-slate-50"
+          aria-expanded="false"
+        >
+          <span class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-[#0D6E6E]" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+            Atur Cara Ringkas &amp; Lokasi Surau
+          </span>
+          <svg id="toggleInfoChevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+          </svg>
+        </button>
+
+        <div id="infoPanel" class="hidden px-4 pb-4 pt-1 border-t-2 border-slate-900 space-y-3 text-xs sm:text-sm">
+          <div class="space-y-2 pt-2">
+            <div class="flex gap-3">
+              <span class="font-extrabold text-[#0D6E6E] w-20 shrink-0">7:00 pagi</span>
+              <span class="text-slate-700 font-medium">Berkumpul di perkarangan surau &amp; pembahagian zon.</span>
+            </div>
+            <div class="flex gap-3">
+              <span class="font-extrabold text-[#0D6E6E] w-20 shrink-0">7:15 pagi</span>
+              <span class="text-slate-700 font-medium">Aktiviti gotong-royong bermula di ketiga-tiga zon.</span>
+            </div>
+            <div class="flex gap-3">
+              <span class="font-extrabold text-[#0D6E6E] w-20 shrink-0">9:30 pagi</span>
+              <span class="text-slate-700 font-medium">Sesi kemas peralatan &amp; jamuan ringan bersama jiran.</span>
+            </div>
+          </div>
+
+          <div class="bg-[#FFFBEB] border border-slate-300 rounded-xl p-3 flex items-center justify-between gap-2">
+            <div>
+              <p class="font-extrabold text-slate-900 text-xs">Surau Taman Kota Damansara</p>
+              <p class="text-[11px] text-slate-600">Kota Damansara, 47810 Petaling Jaya, Selangor</p>
+            </div>
+            <button
+              id="copyAddressBtn"
+              type="button"
+              class="brutal-btn shrink-0 bg-white border-2 border-slate-900 text-[11px] font-extrabold px-2.5 py-1.5 rounded-lg brutal-shadow-sm"
+            >
+              Salin Alamat
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nota Kaki Ringkas -->
+      <p class="text-center text-xs font-semibold text-slate-800/80 pt-1">
+        Anjuran Jawatankuasa Surau Taman Kota Damansara • Sarapan ringan disediakan.
+      </p>
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- BAR BUTANG UTAMA MELEKAT DI BAWAH (STICKY CTA)            -->
+    <!-- ========================================================= -->
+    <div class="fixed bottom-0 left-0 right-0 md:static bg-[#FCD34D]/95 backdrop-blur-sm border-t-2 border-slate-900 md:border-t-0 px-5 py-3.5 z-30">
+      <div class="max-w-lg mx-auto">
+        <button
+          id="mainJoinBtn"
+          type="button"
+          class="brutal-btn w-full bg-[#E55B3C] hover:bg-[#d84f30] text-white font-extrabold text-base text-center py-3.5 rounded-2xl border-2 border-slate-900 brutal-shadow"
+        >
+          Saya nak sertai
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: BORANG PENDAFTARAN PESERTA                       -->
+  <!-- ========================================================= -->
+  <div
+    id="joinModal"
+    class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/70 p-0 sm:p-4 backdrop-blur-[2px]"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="joinModalTitle"
+  >
+    <div class="w-full max-w-md bg-[#FFFBEB] border-t-[3px] sm:border-[3px] border-slate-900 rounded-t-3xl sm:rounded-3xl brutal-shadow overflow-hidden animate-pop-in max-h-[92vh] flex flex-col">
+      <!-- Kepala Modal -->
+      <div class="bg-[#0D6E6E] px-5 py-4 flex items-center justify-between border-b-2 border-slate-900">
+        <div>
+          <h2 id="joinModalTitle" class="font-poster text-white text-2xl uppercase tracking-wide">
+            Sertai Gotong-Royong
+          </h2>
+          <p class="text-xs text-teal-100 font-medium">2 Januari 2027 • 7:00 Pagi</p>
+        </div>
+        <button
+          type="button"
+          data-close-modal="joinModal"
+          class="brutal-btn w-9 h-9 rounded-xl bg-[#FCD34D] text-slate-950 border-2 border-slate-900 flex items-center justify-center font-extrabold"
+          aria-label="Tutup borang"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Kandungan Borang -->
+      <form id="joinForm" class="p-5 space-y-4 overflow-y-auto" novalidate>
+        <!-- Nama Penuh -->
+        <div>
+          <label for="inputName" class="block text-xs font-extrabold uppercase tracking-wide text-slate-900 mb-1.5">
+            Nama Penuh <span class="text-[#E55B3C]">*</span>
+          </label>
+          <input
+            id="inputName"
+            type="text"
+            required
+            placeholder="Contoh: Encik Ahmad bin Ismail"
+            class="w-full bg-white border-2 border-slate-900 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0D6E6E]"
+          />
+          <p id="errorName" class="hidden text-xs font-bold text-[#E55B3C] mt-1">Sila masukkan nama anda.</p>
+        </div>
+
+        <!-- No. Rumah / Jalan -->
+        <div>
+          <label for="inputAddress" class="block text-xs font-extrabold uppercase tracking-wide text-slate-900 mb-1.5">
+            No. Rumah / Jalan (Taman Kota Damansara)
+          </label>
+          <input
+            id="inputAddress"
+            type="text"
+            placeholder="Contoh: No. 12, Jalan Pekaka 8/3"
+            class="w-full bg-white border-2 border-slate-900 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0D6E6E]"
+          />
+        </div>
+
+        <!-- Bilangan Peserta (Stepper) -->
+        <div>
+          <label class="block text-xs font-extrabold uppercase tracking-wide text-slate-900 mb-1.5">
+            Bilangan Peserta (Termasuk Anda)
+          </label>
+          <div class="inline-flex items-center gap-3 bg-white border-2 border-slate-900 rounded-xl p-1.5">
+            <button
+              id="minusCountBtn"
+              type="button"
+              class="brutal-btn w-9 h-9 rounded-lg bg-[#FCD34D] border-2 border-slate-900 font-extrabold text-lg flex items-center justify-center"
+              aria-label="Kurangkan bilangan peserta"
+            >
+              −
+            </button>
+            <span id="formPaxCount" class="w-10 text-center text-base font-extrabold text-slate-950">1</span>
+            <button
+              id="plusCountBtn"
+              type="button"
+              class="brutal-btn w-9 h-9 rounded-lg bg-[#FCD34D] border-2 border-slate-900 font-extrabold text-lg flex items-center justify-center"
+              aria-label="Tambahkan bilangan peserta"
+            >
+              +
+            </button>
+          </div>
+        </div>
+
+        <!-- Pilihan Zon Pembersihan -->
+        <div>
+          <label for="inputZone" class="block text-xs font-extrabold uppercase tracking-wide text-slate-900 mb-1.5">
+            Pilihan Zon Pembersihan
+          </label>
+          <select
+            id="inputZone"
+            class="w-full bg-white border-2 border-slate-900 rounded-xl px-3.5 py-2.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0D6E6E]"
+          >
+            <option value="Buang sampah">Buang sampah</option>
+            <option value="Bersihkan jalan kawasan surau">Bersihkan jalan kawasan surau</option>
+            <option value="Bersihkan kawasan solat">Bersihkan kawasan solat</option>
+          </select>
+        </div>
+
+        <!-- Peralatan Yang Dibawa -->
+        <div>
+          <span class="block text-xs font-extrabold uppercase tracking-wide text-slate-900 mb-1.5">
+            Peralatan Yang Dibawa
+          </span>
+          <div class="grid grid-cols-2 gap-2.5">
+            <label class="flex items-center gap-2 bg-white border-2 border-slate-900 rounded-xl px-3 py-2.5 text-xs sm:text-sm font-bold cursor-pointer">
+              <input id="formBringBroom" type="checkbox" checked class="w-4 h-4 accent-[#0D6E6E]" />
+              <span>Penyapu</span>
+            </label>
+            <label class="flex items-center gap-2 bg-white border-2 border-slate-900 rounded-xl px-3 py-2.5 text-xs sm:text-sm font-bold cursor-pointer">
+              <input id="formBringCloth" type="checkbox" checked class="w-4 h-4 accent-[#0D6E6E]" />
+              <span>Kain lap</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Butang Hantar -->
+        <button
+          type="submit"
+          class="brutal-btn w-full bg-[#E55B3C] hover:bg-[#d84f30] text-white font-extrabold text-sm sm:text-base py-3.5 rounded-2xl border-2 border-slate-900 brutal-shadow"
+        >
+          Sahkan Penyertaan
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: PAS PENYERTAAN / SEMAK PENDAFTARAN               -->
+  <!-- ========================================================= -->
+  <div
+    id="ticketModal"
+    class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/70 p-0 sm:p-4 backdrop-blur-[2px]"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="ticketModalTitle"
+  >
+    <div class="w-full max-w-md bg-[#FFFBEB] border-t-[3px] sm:border-[3px] border-slate-900 rounded-t-3xl sm:rounded-3xl brutal-shadow overflow-hidden animate-pop-in">
+      <div class="bg-emerald-600 px-5 py-4 flex items-center justify-between border-b-2 border-slate-900">
+        <div>
+          <h2 id="ticketModalTitle" class="font-poster text-white text-2xl uppercase tracking-wide">
+            Pas Penyertaan Anda
+          </h2>
+          <p class="text-xs text-emerald-100 font-semibold">Terima kasih kerana menyertai!</p>
+        </div>
+        <button
+          type="button"
+          data-close-modal="ticketModal"
+          class="brutal-btn w-9 h-9 rounded-xl bg-[#FCD34D] text-slate-950 border-2 border-slate-900 flex items-center justify-center font-extrabold"
+          aria-label="Tutup pas penyertaan"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <div id="ticketDetails" class="bg-white border-2 border-slate-900 rounded-2xl p-4 space-y-2.5 text-sm">
+          <!-- Diisi secara dinamik oleh JavaScript -->
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <button
+            id="editRegistrationBtn"
+            type="button"
+            class="brutal-btn bg-[#FCD34D] text-slate-950 border-2 border-slate-900 font-extrabold text-xs sm:text-sm py-3 rounded-xl brutal-shadow-sm"
+          >
+            Kemaskini
+          </button>
+          <button
+            id="requestCancelBtn"
+            type="button"
+            class="brutal-btn bg-white text-[#E55B3C] border-2 border-slate-900 font-extrabold text-xs sm:text-sm py-3 rounded-xl brutal-shadow-sm"
+          >
+            Batal Penyertaan
+          </button>
+        </div>
+
+        <!-- Pengesahan Pembatalan Tanpa confirm() -->
+        <div id="cancelConfirmBox" class="hidden bg-red-50 border-2 border-slate-900 rounded-xl p-3 space-y-2.5">
+          <p class="text-xs font-bold text-slate-900">Anda pasti mahu membatalkan pendaftaran anda?</p>
+          <div class="flex gap-2">
+            <button
+              id="confirmCancelBtn"
+              type="button"
+              class="brutal-btn flex-1 bg-[#E55B3C] text-white border-2 border-slate-900 text-xs font-extrabold py-2 rounded-lg"
+            >
+              Ya, Batalkan
+            </button>
+            <button
+              id="abortCancelBtn"
+              type="button"
+              class="brutal-btn flex-1 bg-white text-slate-900 border-2 border-slate-900 text-xs font-extrabold py-2 rounded-lg"
+            >
+              Tidak
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 3: SENARAI PESERTA PENDUDUK                         -->
+  <!-- ========================================================= -->
+  <div
+    id="participantsModal"
+    class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/70 p-0 sm:p-4 backdrop-blur-[2px]"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="participantsModalTitle"
+  >
+    <div class="w-full max-w-md bg-[#FFFBEB] border-t-[3px] sm:border-[3px] border-slate-900 rounded-t-3xl sm:rounded-3xl brutal-shadow overflow-hidden animate-pop-in max-h-[85vh] flex flex-col">
+      <div class="bg-[#0D6E6E] px-5 py-4 flex items-center justify-between border-b-2 border-slate-900">
+        <div>
+          <h2 id="participantsModalTitle" class="font-poster text-white text-2xl uppercase tracking-wide">
+            Senarai Peserta
+          </h2>
+          <p id="participantsSubtitle" class="text-xs text-teal-100 font-medium">Penduduk Taman Kota Damansara</p>
+        </div>
+        <button
+          type="button"
+          data-close-modal="participantsModal"
+          class="brutal-btn w-9 h-9 rounded-xl bg-[#FCD34D] text-slate-950 border-2 border-slate-900 flex items-center justify-center font-extrabold"
+          aria-label="Tutup senarai peserta"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Penapis Zon -->
+      <div class="px-4 pt-3 pb-2 flex gap-1.5 overflow-x-auto border-b border-slate-200 bg-white">
+        <button type="button" data-filter="Semua" class="filter-pill px-3 py-1.5 rounded-full text-xs font-extrabold border-2 border-slate-900 bg-slate-900 text-[#FCD34D] shrink-0">Semua</button>
+        <button type="button" data-filter="Buang sampah" class="filter-pill px-3 py-1.5 rounded-full text-xs font-bold border-2 border-slate-900 bg-white text-slate-900 shrink-0">Buang sampah</button>
+        <button type="button" data-filter="Bersihkan jalan kawasan surau" class="filter-pill px-3 py-1.5 rounded-full text-xs font-bold border-2 border-slate-900 bg-white text-slate-900 shrink-0">Jalan surau</button>
+        <button type="button" data-filter="Bersihkan kawasan solat" class="filter-pill px-3 py-1.5 rounded-full text-xs font-bold border-2 border-slate-900 bg-white text-slate-900 shrink-0">Kawasan solat</button>
+      </div>
+
+      <div id="participantsList" class="p-4 space-y-2.5 overflow-y-auto flex-1">
+        <!-- Senarai dijana oleh JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- PEMBERITAHUAN TOAST (GANTI alert())                       -->
+  <!-- ========================================================= -->
+  <div
+    id="toastBox"
+    role="status"
+    aria-live="polite"
+    class="fixed top-4 left-1/2 -translate-x-1/2 z-[60] hidden max-w-[92vw] sm:max-w-sm bg-slate-950 text-[#FCD34D] border-2 border-[#FCD34D] px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-bold text-center"
+  ></div>
+
+  <!-- ========================================================= -->
+  <!-- SKRIP INTERAKTIF HALAMAN                                  -->
+  <!-- ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Kunci storan tempatan untuk mengekalkan pendaftaran & senarai semak pengguna
+      const STORAGE_KEYS = {
+        USER_REG: 'gr_surau_kd_user_reg_v1',
+        CHECKLIST: 'gr_surau_kd_checklist_v1'
+      };
+
+      // Data awal peserta jiran setempat supaya suasana komuniti terasa meriah
+      const BASE_PARTICIPANTS = [
+        { name: 'Hj. Razak bin Othman', address: 'Jalan Pekaka 8/1', pax: 2, zone: 'Bersihkan kawasan solat', gear: ['Penyapu', 'Kain lap'] },
+        { name: 'Puan Salmah binti Yusof', address: 'Jalan Pekaka 8/4', pax: 2, zone: 'Bersihkan kawasan solat', gear: ['Kain lap'] },
+        { name: 'Encik Hafizuddin', address: 'Jalan Camar 4/2', pax: 3, zone: 'Bersihkan jalan kawasan surau', gear: ['Penyapu'] },
+        { name: 'Encik Faizal & Keluarga', address: 'Jalan Pekaka 8/7', pax: 3, zone: 'Bersihkan jalan kawasan surau', gear: ['Penyapu', 'Kain lap'] },
+        { name: 'Sdr. Amirul Hakim', address: 'Jalan Nuri 7/3', pax: 2, zone: 'Buang sampah', gear: ['Penyapu'] },
+        { name: 'Puan Norazlina', address: 'Jalan Merbah 10/1', pax: 3, zone: 'Bersihkan kawasan solat', gear: ['Kain lap'] },
+        { name: 'Encik Roslan', address: 'Jalan Camar 4/5', pax: 2, zone: 'Bersihkan jalan kawasan surau', gear: ['Penyapu'] },
+        { name: 'Sdr. Danish Irfan', address: 'Jalan Pekaka 8/2', pax: 4, zone: 'Buang sampah', gear: ['Penyapu', 'Kain lap'] }
+      ];
+
+      // Keadaan aplikasi
+      let userRegistration = null;
+      let checklistState = { penyapu: false, kainlap: false, sarung: false, air: false };
+      let currentPax = 1;
+      let activeFilter = 'Semua';
+      let toastTimer = null;
+
+      // Rujukan elemen DOM
+      const el = {
+        countdownText: document.getElementById('countdownText'),
+        headerParticipantCount: document.getElementById('headerParticipantCount'),
+        registeredBanner: document.getElementById('registeredBanner'),
+        registeredSummaryText: document.getElementById('registeredSummaryText'),
+        mainJoinBtn: document.getElementById('mainJoinBtn'),
+        viewTicketBtn: document.getElementById('viewTicketBtn'),
+        openParticipantsBtn: document.getElementById('openParticipantsBtn'),
+        downloadIcsBtn: document.getElementById('downloadIcsBtn'),
+        shareEventBtn: document.getElementById('shareEventBtn'),
+        toggleInfoBtn: document.getElementById('toggleInfoBtn'),
+        toggleInfoChevron: document.getElementById('toggleInfoChevron'),
+        infoPanel: document.getElementById('infoPanel'),
+        copyAddressBtn: document.getElementById('copyAddressBtn'),
+        checklistStatusBadge: document.getElementById('checklistStatusBadge'),
+        joinModal: document.getElementById('joinModal'),
+        joinForm: document.getElementById('joinForm'),
+        inputName: document.getElementById('inputName'),
+        errorName: document.getElementById('errorName'),
+        inputAddress: document.getElementById('inputAddress'),
+        inputZone: document.getElementById('inputZone'),
+        formPaxCount: document.getElementById('formPaxCount'),
+        minusCountBtn: document.getElementById('minusCountBtn'),
+        plusCountBtn: document.getElementById('plusCountBtn'),
+        formBringBroom: document.getElementById('formBringBroom'),
+        formBringCloth: document.getElementById('formBringCloth'),
+        ticketModal: document.getElementById('ticketModal'),
+        ticketDetails: document.getElementById('ticketDetails'),
+        editRegistrationBtn: document.getElementById('editRegistrationBtn'),
+        requestCancelBtn: document.getElementById('requestCancelBtn'),
+        cancelConfirmBox: document.getElementById('cancelConfirmBox'),
+        confirmCancelBtn: document.getElementById('confirmCancelBtn'),
+        abortCancelBtn: document.getElementById('abortCancelBtn'),
+        participantsModal: document.getElementById('participantsModal'),
+        participantsSubtitle: document.getElementById('participantsSubtitle'),
+        participantsList: document.getElementById('participantsList'),
+        toastBox: document.getElementById('toastBox')
+      };
+
+      /* ---------------------------------------------------------
+         1. FUNGSI UTILITI (Storan, Toast, Salin Papan Keratan)
+      --------------------------------------------------------- */
+      function loadSavedState() {
+        try {
+          const savedReg = localStorage.getItem(STORAGE_KEYS.USER_REG);
+          if (savedReg) userRegistration = JSON.parse(savedReg);
+
+          const savedChecklist = localStorage.getItem(STORAGE_KEYS.CHECKLIST);
+          if (savedChecklist) checklistState = { ...checklistState, ...JSON.parse(savedChecklist) };
+        } catch (err) {
+          console.warn('Storan tempatan tidak tersedia:', err);
+        }
+      }
+
+      function saveUserRegistration() {
+        try {
+          if (userRegistration) {
+            localStorage.setItem(STORAGE_KEYS.USER_REG, JSON.stringify(userRegistration));
+          } else {
+            localStorage.removeItem(STORAGE_KEYS.USER_REG);
+          }
+        } catch (err) {
+          console.warn('Gagal menyimpan pendaftaran:', err);
+        }
+      }
+
+      function saveChecklistState() {
+        try {
+          localStorage.setItem(STORAGE_KEYS.CHECKLIST, JSON.stringify(checklistState));
+        } catch (err) {
+          console.warn('Gagal menyimpan senarai semak:', err);
+        }
+      }
+
+      function showToast(message) {
+        clearTimeout(toastTimer);
+        el.toastBox.textContent = message;
+        el.toastBox.classList.remove('hidden');
+        el.toastBox.classList.add('animate-pop-in');
+
+        toastTimer = setTimeout(() => {
+          el.toastBox.classList.add('hidden');
+        }, 3200);
+      }
+
+      // Gunakan document.execCommand('copy') supaya serasi dalam persekitaran iframe
+      function copyTextToClipboard(text, successMsg) {
+        try {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.left = '-9999px';
+          document.body.appendChild(textarea);
+          textarea.select();
+          textarea.setSelectionRange(0, text.length);
+          const ok = document.execCommand('copy');
+          document.body.removeChild(textarea);
+          if (ok) {
+            showToast(successMsg);
+          } else {
+            showToast('Sila salin teks secara manual.');
+          }
+        } catch (err) {
+          showToast('Tidak dapat menyalin teks pada pelayar ini.');
+        }
+      }
+
+      /* ---------------------------------------------------------
+         2. KIRAAN DETIK MASA NYATA (2 Januari 2027, 7:00 Pagi MYT)
+      --------------------------------------------------------- */
+      function updateCountdown() {
+        // 2 Januari 2027, 07:00:00 waktu Malaysia (UTC+8)
+        const eventTime = new Date('2027-01-02T07:00:00+08:00').getTime();
+        const now = Date.now();
+        const diff = eventTime - now;
+
+        if (diff <= 0) {
+          el.countdownText.textContent = 'Hari Gotong-Royong Telah Tiba! Jumpa di Surau.';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+
+        if (days > 0) {
+          el.countdownText.textContent = `Tinggal ${days} hari, ${hours} jam, ${mins} minit lagi`;
+        } else {
+          el.countdownText.textContent = `Tinggal ${hours} jam, ${mins} minit lagi!`;
+        }
+      }
+
+      /* ---------------------------------------------------------
+         3. KEMASKINI ANTARAMUKA (Statistik, Senarai Semak, Banner)
+      --------------------------------------------------------- */
+      function getAllParticipants() {
+        return userRegistration
+          ? [{ ...userRegistration, isMe: true }, ...BASE_PARTICIPANTS]
+          : [...BASE_PARTICIPANTS];
+      }
+
+      function renderStatsAndBanner() {
+        const all = getAllParticipants();
+        const totalPax = all.reduce((sum, item) => sum + (Number(item.pax) || 1), 0);
+        el.headerParticipantCount.textContent = totalPax;
+
+        // Kira bilangan peserta bagi setiap zon
+        const zoneTotals = {
+          'Buang sampah': 0,
+          'Bersihkan jalan kawasan surau': 0,
+          'Bersihkan kawasan solat': 0
+        };
+
+        all.forEach((p) => {
+          if (zoneTotals[p.zone] !== undefined) {
+            zoneTotals[p.zone] += Number(p.pax) || 1;
+          }
+        });
+
+        document.querySelectorAll('[data-zone-count]').forEach((badge) => {
+          const z = badge.getAttribute('data-zone-count');
+          badge.textContent = `${zoneTotals[z] || 0} peserta`;
+        });
+
+        // Kemaskini banner & butang utama berdasarkan status pendaftaran pengguna
+        if (userRegistration) {
+          el.registeredBanner.classList.remove('hidden');
+          el.registeredSummaryText.textContent = `${userRegistration.name} (${userRegistration.pax} orang) • Zon: ${userRegistration.zone}`;
+          el.mainJoinBtn.textContent = 'Semak Pas Penyertaan Saya';
+          el.mainJoinBtn.classList.remove('bg-[#E55B3C]', 'hover:bg-[#d84f30]');
+          el.mainJoinBtn.classList.add('bg-[#0D6E6E]', 'hover:bg-[#0a5a5a]');
+        } else {
+          el.registeredBanner.classList.add('hidden');
+          el.mainJoinBtn.textContent = 'Saya nak sertai';
+          el.mainJoinBtn.classList.remove('bg-[#0D6E6E]', 'hover:bg-[#0a5a5a]');
+          el.mainJoinBtn.classList.add('bg-[#E55B3C]', 'hover:bg-[#d84f30]');
+        }
+      }
+
+      function renderChecklist() {
+        document.querySelectorAll('[data-gear]').forEach((checkbox) => {
+          const key = checkbox.getAttribute('data-gear');
+          checkbox.checked = Boolean(checklistState[key]);
+        });
+
+        const mandatoryDone = (checklistState.penyapu ? 1 : 0) + (checklistState.kainlap ? 1 : 0);
+        if (mandatoryDone === 2) {
+          el.checklistStatusBadge.textContent = '2/2 Wajib Sedia ✓';
+          el.checklistStatusBadge.className = 'text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-emerald-600 text-white shrink-0';
+        } else {
+          el.checklistStatusBadge.textContent = `${mandatoryDone}/2 Wajib`;
+          el.checklistStatusBadge.className = 'text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 shrink-0';
+        }
+      }
+
+      /* ---------------------------------------------------------
+         4. PENGURUSAN MODAL (Buka, Tutup, Borang, Pas, Senarai)
+      --------------------------------------------------------- */
+      function openModal(modalEl) {
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal(modalEl) {
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      function openJoinModal(preselectedZone) {
+        el.errorName.classList.add('hidden');
+
+        if (userRegistration) {
+          el.inputName.value = userRegistration.name;
+          el.inputAddress.value = userRegistration.address || '';
+          currentPax = userRegistration.pax || 1;
+          el.inputZone.value = preselectedZone || userRegistration.zone;
+          el.formBringBroom.checked = userRegistration.gear.includes('Penyapu');
+          el.formBringCloth.checked = userRegistration.gear.includes('Kain lap');
+        } else {
+          el.inputName.value = '';
+          el.inputAddress.value = '';
+          currentPax = 1;
+          if (preselectedZone) el.inputZone.value = preselectedZone;
+          el.formBringBroom.checked = true;
+          el.formBringCloth.checked = true;
+        }
+
+        el.formPaxCount.textContent = currentPax;
+        openModal(el.joinModal);
+      }
+
+      function openTicketModal() {
+        if (!userRegistration) return;
+        el.cancelConfirmBox.classList.add('hidden');
+
+        const gearText = userRegistration.gear.length > 0
+          ? userRegistration.gear.join(' & ')
+          : 'Tiada dinyatakan';
+
+        el.ticketDetails.innerHTML = `
+          <div class="flex justify-between gap-2 pb-2 border-b border-slate-200">
+            <span class="text-slate-500 font-semibold">Nama</span>
+            <span class="font-extrabold text-slate-900 text-right">${escapeHtml(userRegistration.name)}</span>
+          </div>
+          <div class="flex justify-between gap-2 pb-2 border-b border-slate-200">
+            <span class="text-slate-500 font-semibold">Alamat</span>
+            <span class="font-bold text-slate-900 text-right">${escapeHtml(userRegistration.address || 'Taman Kota Damansara')}</span>
+          </div>
+          <div class="flex justify-between gap-2 pb-2 border-b border-slate-200">
+            <span class="text-slate-500 font-semibold">Bilangan</span>
+            <span class="font-extrabold text-[#0D6E6E]">${userRegistration.pax} orang</span>
+          </div>
+          <div class="flex justify-between gap-2 pb-2 border-b border-slate-200">
+            <span class="text-slate-500 font-semibold">Zon Tugas</span>
+            <span class="font-extrabold text-slate-900 text-right">${escapeHtml(userRegistration.zone)}</span>
+          </div>
+          <div class="flex justify-between gap-2">
+            <span class="text-slate-500 font-semibold">Peralatan</span>
+            <span class="font-bold text-slate-900 text-right">${escapeHtml(gearText)}</span>
+          </div>
+        `;
+
+        openModal(el.ticketModal);
+      }
+
+      function renderParticipantsList() {
+        const all = getAllParticipants();
+        const filtered = activeFilter === 'Semua'
+          ? all
+          : all.filter((p) => p.zone === activeFilter);
+
+        const totalShownPax = filtered.reduce((s, p) => s + (Number(p.pax) || 1), 0);
+        el.participantsSubtitle.textContent = `${totalShownPax} peserta • ${activeFilter}`;
+
+        if (filtered.length === 0) {
+          el.participantsList.innerHTML = `
+            <p class="text-center text-xs font-semibold text-slate-500 py-6">
+              Tiada peserta berdaftar dalam zon ini buat masa ini.
+            </p>
+          `;
+          return;
+        }
+
+        el.participantsList.innerHTML = filtered.map((p) => `
+          <div class="bg-white border-2 border-slate-900 rounded-2xl p-3 flex items-center justify-between gap-3 ${p.isMe ? 'ring-2 ring-emerald-500 bg-emerald-50/40' : ''}">
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                <p class="text-sm font-extrabold text-slate-900 truncate">${escapeHtml(p.name)}</p>
+                ${p.isMe ? '<span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-emerald-600 text-white shrink-0">Anda</span>' : ''}
+              </div>
+              <p class="text-xs text-slate-600 font-medium truncate">${escapeHtml(p.address || 'Taman Kota Damansara')} • ${escapeHtml(p.zone)}</p>
+            </div>
+            <span class="shrink-0 text-xs font-extrabold px-2.5 py-1 rounded-xl bg-[#FCD34D] border border-slate-900 text-slate-950">
+              ${p.pax} org
+            </span>
+          </div>
+        `).join('');
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      /* ---------------------------------------------------------
+         5. MUAT TURUN KALENDAR (.ICS) & KONGSI HEBAHAN
+      --------------------------------------------------------- */
+      function downloadCalendarFile() {
+        try {
+          const icsContent = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//Surau Taman Kota Damansara//Gotong-Royong//MS',
+            'BEGIN:VEVENT',
+            'DTSTART:20270101T230000Z', // 2 Jan 2027 07:00 MYT (UTC+8)
+            'DTEND:20270102T020000Z',   // 2 Jan 2027 10:00 MYT (UTC+8)
+            'SUMMARY:Gotong-Royong Surau Taman Kota Damansara',
+            'DESCRIPTION:Jom sertai gotong-royong surau! Sila bawa penyapu dan kain lap. Fokus: buang sampah, bersihkan jalan kawasan surau, dan bersihkan kawasan solat.',
+            'LOCATION:Surau Taman Kota Damansara, Petaling Jaya, Selangor',
+            'END:VEVENT',
+            'END:VCALENDAR'
+          ].join('\r\n');
+
+          const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = 'gotong-royong-surau-kota-damansara.ics';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+
+          showToast('Fail kalendar (.ics) berjaya dimuat turun!');
+        } catch (err) {
+          showToast('Maaf, muat turun kalendar tidak disokong pada peranti ini.');
+        }
+      }
+
+      function shareEvent() {
+        const shareMessage =
+          'Assalamualaikum jiran-jiran Taman Kota Damansara!\n\n' +
+          'Jom sertai *Gotong-Royong Surau Kita*\n' +
+          'Tarikh: Sabtu, 2 Januari 2027\n' +
+          'Masa: 7:00 pagi\n' +
+          'Sila bawa: Penyapu & kain lap\n\n' +
+          'Fokus pembersihan:\n' +
+          '1. Buang sampah\n' +
+          '2. Bersihkan jalan kawasan surau\n' +
+          '3. Bersihkan kawasan solat\n\n' +
+          'Jumpa anda di Surau Taman Kota Damansara!';
+
+        // Cuba kongsi natif jika disokong pada telefon, jika tidak salin ke papan keratan
+        if (navigator.share) {
+          navigator.share({
+            title: 'Gotong-Royong Surau Taman Kota Damansara',
+            text: shareMessage
+          }).catch(() => {
+            copyTextToClipboard(shareMessage, 'Teks hebahan disalin! Boleh tampal di WhatsApp.');
+          });
+        } else {
+          copyTextToClipboard(shareMessage, 'Teks hebahan disalin! Boleh tampal di WhatsApp.');
+        }
+      }
+
+      /* ---------------------------------------------------------
+         6. PENGENDALI ACARA (EVENT LISTENERS)
+      --------------------------------------------------------- */
+      function bindEvents() {
+        // Butang Utama ("Saya nak sertai" / "Semak Pas")
+        el.mainJoinBtn.addEventListener('click', () => {
+          if (userRegistration) {
+            openTicketModal();
+          } else {
+            openJoinModal();
+          }
+        });
+
+        // Butang Semak pada banner
+        el.viewTicketBtn.addEventListener('click', openTicketModal);
+
+        // Kad Fokus Pembersihan — buka borang dengan zon terpilih
+        document.querySelectorAll('.zone-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            const zone = card.getAttribute('data-zone');
+            openJoinModal(zone);
+          });
+        });
+
+        // Senarai Semak Peralatan
+        document.querySelectorAll('[data-gear]').forEach((checkbox) => {
+          checkbox.addEventListener('change', () => {
+            const key = checkbox.getAttribute('data-gear');
+            checklistState[key] = checkbox.checked;
+            saveChecklistState();
+            renderChecklist();
+          });
+        });
+
+        // Stepper Bilangan Peserta
+        el.minusCountBtn.addEventListener('click', () => {
+          if (currentPax > 1) {
+            currentPax -= 1;
+            el.formPaxCount.textContent = currentPax;
+          }
+        });
+
+        el.plusCountBtn.addEventListener('click', () => {
+          if (currentPax < 10) {
+            currentPax += 1;
+            el.formPaxCount.textContent = currentPax;
+          }
+        });
+
+        // Hantar Borang Pendaftaran
+        el.joinForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = el.inputName.value.trim();
+
+          if (!name) {
+            el.errorName.classList.remove('hidden');
+            el.inputName.focus();
+            return;
+          }
+
+          el.errorName.classList.add('hidden');
+
+          const gear = [];
+          if (el.formBringBroom.checked) gear.push('Penyapu');
+          if (el.formBringCloth.checked) gear.push('Kain lap');
+
+          // Selarikan senarai semak wajib jika dipilih dalam borang
+          if (el.formBringBroom.checked) checklistState.penyapu = true;
+          if (el.formBringCloth.checked) checklistState.kainlap = true;
+          saveChecklistState();
+          renderChecklist();
+
+          userRegistration = {
+            name,
+            address: el.inputAddress.value.trim() || 'Taman Kota Damansara',
+            pax: currentPax,
+            zone: el.inputZone.value,
+            gear
+          };
+
+          saveUserRegistration();
+          renderStatsAndBanner();
+          closeModal(el.joinModal);
+          showToast('Alhamdulillah! Penyertaan anda telah direkodkan.');
+        });
+
+        // Kemaskini & Batal Pendaftaran pada Modal Pas
+        el.editRegistrationBtn.addEventListener('click', () => {
+          closeModal(el.ticketModal);
+          openJoinModal();
+        });
+
+        el.requestCancelBtn.addEventListener('click', () => {
+          el.cancelConfirmBox.classList.remove('hidden');
+        });
+
+        el.abortCancelBtn.addEventListener('click', () => {
+          el.cancelConfirmBox.classList.add('hidden');
+        });
+
+        el.confirmCancelBtn.addEventListener('click', () => {
+          userRegistration = null;
+          saveUserRegistration();
+          renderStatsAndBanner();
+          closeModal(el.ticketModal);
+          showToast('Pendaftaran anda telah dibatalkan.');
+        });
+
+        // Modal Senarai Peserta & Penapis Zon
+        el.openParticipantsBtn.addEventListener('click', () => {
+          renderParticipantsList();
+          openModal(el.participantsModal);
+        });
+
+        document.querySelectorAll('.filter-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeFilter = btn.getAttribute('data-filter');
+            document.querySelectorAll('.filter-pill').forEach((b) => {
+              b.classList.remove('bg-slate-900', 'text-[#FCD34D]', 'font-extrabold');
+              b.classList.add('bg-white', 'text-slate-900', 'font-bold');
+            });
+            btn.classList.remove('bg-white', 'text-slate-900', 'font-bold');
+            btn.classList.add('bg-slate-900', 'text-[#FCD34D]', 'font-extrabold');
+            renderParticipantsList();
+          });
+        });
+
+        // Buka / Tutup Panel Atur Cara & Lokasi
+        el.toggleInfoBtn.addEventListener('click', () => {
+          const isHidden = el.infoPanel.classList.toggle('hidden');
+          el.toggleInfoBtn.setAttribute('aria-expanded', String(!isHidden));
+          el.toggleInfoChevron.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
+        });
+
+        // Salin Alamat Surau
+        el.copyAddressBtn.addEventListener('click', () => {
+          copyTextToClipboard(
+            'Surau Taman Kota Damansara, Kota Damansara, 47810 Petaling Jaya, Selangor',
+            'Alamat surau berjaya disalin!'
+          );
+        });
+
+        // Simpan Kalendar & Kongsi Hebahan
+        el.downloadIcsBtn.addEventListener('click', downloadCalendarFile);
+        el.shareEventBtn.addEventListener('click', shareEvent);
+
+        // Tutup modal melalui butang X atau klik luar kotak modal
+        document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const targetId = btn.getAttribute('data-close-modal');
+            const targetModal = document.getElementById(targetId);
+            if (targetModal) closeModal(targetModal);
+          });
+        });
+
+        [el.joinModal, el.ticketModal, el.participantsModal].forEach((modal) => {
+          modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal(modal);
+          });
+        });
+
+        // Tutup modal dengan kekunci Escape
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            [el.joinModal, el.ticketModal, el.participantsModal].forEach((m) => {
+              if (!m.classList.contains('hidden')) closeModal(m);
+            });
+          }
+        });
+      }
+
+      /* ---------------------------------------------------------
+         7. PERMULAAN HALAMAN
+      --------------------------------------------------------- */
+      function init() {
+        loadSavedState();
+        renderStatsAndBanner();
+        renderChecklist();
+        updateCountdown();
+        setInterval(updateCountdown, 30000);
+        bindEvents();
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
